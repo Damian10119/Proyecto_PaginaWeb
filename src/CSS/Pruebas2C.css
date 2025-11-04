@@ -1,0 +1,139 @@
+body {
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    margin-top: 20px;
+    display: inline-flex;
+    align-items: center;
+}
+.carousel {
+    width: 80%;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+}
+
+.carousel-images {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-images img {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.carruseles-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 20px auto;
+    width: 100%;
+}
+
+
+.carrusel-item {
+    flex: 1;
+    max-width: 30%; 
+    margin: 10px;
+    text-align: center; 
+}
+
+.carousel {
+    width: 100%; 
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+}
+
+.carousel-images {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-images img {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+
+.carousel-buttons {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+}
+
+.carousel-button {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.carousel-button:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+#titulo {
+    color: rgba(175, 136, 6, 0.877); 
+}
+button {
+    background-color: #793305; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+        /* Encabezado principal */
+.encabezado {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: #f5f5f5;
+padding: 10px 20px;
+font-family: 'Georgia', serif; 
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.header-left a {
+margin-right: 20px;
+font-size: 16px;
+color: #333;
+text-decoration: none;
+font-weight: bold;
+transition: color 0.3s;
+}
+
+.header-left a:hover {
+color: #007BFF; 
+}
+
+
+.header-right a {
+margin-left: 10px;
+text-decoration: none;
+}
+
+.header-right img {
+width: 40px;
+height: 40px;
+border-radius: 50%; 
+transition: transform 0.3s;
+}
+
+.header-right img:hover {
+transform: scale(1.2); 
+}
